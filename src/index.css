@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;*/
+
+@import "@radix-ui/themes/styles.css";
+
+/* Import Radix color scales for dark theme  */
+@import "@radix-ui/colors/gray.css";
+@import "@radix-ui/colors/slate.css";
+
+/* Custom CSS variables for your theme 
+:root,
+.light,
+.light-theme {
+  --color-primary: hsl(0, 0%, 0%);
+  --color-secondary: hsl(0, 0%, 100%);
+  --color-background: hsl(0, 0%, 100%);
+  --color-foreground: hsl(0, 0%, 0%);
+}
+
+.dark,
+.dark-theme {
+  --color-primary: hsl(0, 0%, 0%);
+  --color-secondary: hsl(0, 0%, 100%);
+  --color-background: hsl(0, 0%, 5%);
+  --color-foreground: hsl(0, 0%, 100%);
+}
+
+/* Override Radix theme colors   
+.radix-themes {
+  --accent-1: var(--color-primary);
+  --accent-9: var(--color-primary);
+  --accent-12: var(--color-secondary);
+  --gray-12: var(--color-foreground);
+}
+*/
